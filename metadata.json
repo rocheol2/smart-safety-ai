@@ -1,0 +1,6 @@
+{
+  "name": "Smart Safety AI",
+  "description": "Industrial safety inspection application with AI-powered video analysis and voice input.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
